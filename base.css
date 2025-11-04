@@ -1,0 +1,38 @@
+html, body {
+    margin: 0;
+}
+body {
+    background-color: #f1f1f1;
+    display: flex;
+    justify-content: center;
+}
+
+.wrapper {
+    width: 1200px;
+    display: flex;
+    margin: 0 auto;
+    background-color: rgb(255, 216, 216);
+}
+.main {
+    display: flex;
+    flex-flow: column;
+    width: 85%;
+}
+.menu {
+    width: 15%;
+    background-color: rgb(130, 194, 250);
+    padding: 10px 0px 10px;
+}
+.header {
+    background-color: rgb(03, 131, 223);
+    min-height: 75px;
+}
+.content {
+    background-color: rgba(130, 194, 250, 0.816);
+    min-height: 300px;
+    padding: 20px;
+}
+.footer {
+    background-color: rgb(03, 131, 223);
+    min-height: 70px;
+}
